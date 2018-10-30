@@ -1,6 +1,6 @@
-There are a lot of moving parts to Simorgh. Here is how you create a new component:
+There are a lot of moving parts to Simorgh. We use the [Presentational & Container pattern](https://medium.com/@dan_abramov/smart-and-dumb-components-7ca2f9a7c7d0) for our components, which we build in two corresponding parts.
 
-## Part 1: Create component
+## Part 1: Create the presentational component
 Run the storybook (`npm run storybook`) and visit http://localhost:9001.
 
 Add your component in `src/app/components/[Component Name]/`. You will need:
@@ -37,7 +37,7 @@ storiesOf('Blockquote', module).add('quote with cite', () => (
 ));
 ```
 
-## Part 2: Integrate component
+## Part 2: Create the container component and integrate it
 Once your component front-end is merged, you'll need to integrate it into the renderer. Let's work from the lowest level to the highest level:
 
 ### Add a test
