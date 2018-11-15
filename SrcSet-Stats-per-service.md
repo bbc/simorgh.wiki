@@ -2,6 +2,7 @@ This page has stats for the browser figures that do not support srcset per servi
 
 ## Per service breakdown of Browser and their service viewership percentage
 
+| Service                     | Browser           | Percentage |
 | --------------------------- | ----------------- | ---------- |
 | news                  | Opera Mini         | 1.250 |
 | news                  | IE         | 5.582 |
