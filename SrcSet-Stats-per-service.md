@@ -1,4 +1,6 @@
-This page has stats for the browser figures that do not support srcset per service. 
+This page has stats for the browser figures that do not support srcset per service. Values are produced from [this file](https://github.com/pjlee11/data-crunching/blob/42e4b18d39cc92a0ed5b2be38fda4c3db803001b/getSrcSetSupport.js) where the browser checks invoked by `passesRequirements()` are inferred from https://caniuse.com/#search=srcset. This data gives context to the [responsive image investigation](https://github.com/BBC-News/simorgh/pull/899)
+
+![image](https://user-images.githubusercontent.com/7791726/48619856-b6bc6900-e995-11e8-8705-2b671345577f.png)
 
 ## Per service breakdown of Browser and their service viewership percentage
 
