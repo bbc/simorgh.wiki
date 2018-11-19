@@ -10,34 +10,42 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | --------------------------- | ----------------- | ---------- |
 | news                  | Opera Mini         | 1.250 |
 | news                  | IE         | 5.582 |
+| news                  | Edge         | 0.400 |
 | news                  | Safari         | 0.278 |
 | news                  | Android Browser         | 0.172 |
+| news-cymru                  | Edge         | 0.718 |
 | news-cymru                  | IE         | 8.991 |
 | news-cymru                  | Android Browser         | 0.218 |
 | news-cymru                  | Opera Mini         | 0.087 |
 | news-cymru                  | Safari         | 0.294 |
 | news-cymru                  | BlackBerry Browser         | 0.065 |
 | news-gnl-japanese                  | Safari         | 0.219 |
+| news-gnl-japanese                  | Edge         | 0.094 |
 | news-gnl-japanese                  | IE         | 11.592 |
 | news-gnl-japanese                  | Android Browser         | 0.528 |
 | news-naidheachdan                  | Safari         | 0.838 |
 | news-naidheachdan                  | Opera Mini         | 0.384 |
+| news-naidheachdan                  | Edge         | 0.524 |
 | news-naidheachdan                  | IE         | 7.714 |
 | news-naidheachdan                  | Android Browser         | 0.279 |
+| news-ws-afaanoromoo                  | Edge         | 1.672 |
 | news-ws-afaanoromoo                  | Opera Mini         | 22.368 |
 | news-ws-afaanoromoo                  | IE         | 1.929 |
 | news-ws-afaanoromoo                  | Android Browser         | 1.540 |
 | news-ws-afaanoromoo                  | Safari         | 0.088 |
 | news-ws-afrique                  | Opera Mini         | 26.660 |
 | news-ws-afrique                  | BlackBerry Browser         | 0.072 |
+| news-ws-afrique                  | Edge         | 0.199 |
 | news-ws-afrique                  | IE         | 1.740 |
 | news-ws-afrique                  | Android Browser         | 1.257 |
 | news-ws-afrique                  | Safari         | 0.109 |
 | news-ws-amharic                  | Opera Mini         | 13.646 |
 | news-ws-amharic                  | IE         | 2.601 |
+| news-ws-amharic                  | Edge         | 1.269 |
 | news-ws-amharic                  | Safari         | 0.109 |
 | news-ws-amharic                  | Android Browser         | 2.513 |
 | news-ws-arabic                  | Opera Mini         | 1.870 |
+| news-ws-arabic                  | Edge         | 0.209 |
 | news-ws-arabic                  | Safari         | 0.207 |
 | news-ws-arabic                  | IE         | 1.452 |
 | news-ws-arabic                  | Android Browser         | 1.391 |
@@ -46,6 +54,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-azeri                  | IE         | 0.446 |
 | news-ws-azeri                  | Android Browser         | 1.452 |
 | news-ws-bengali                  | Opera Mini         | 8.534 |
+| news-ws-bengali                  | Edge         | 0.159 |
 | news-ws-bengali                  | IE         | 0.397 |
 | news-ws-bengali                  | Android Browser         | 1.739 |
 | news-ws-burmese                  | IE         | 0.323 |
@@ -56,6 +65,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-gahuza                  | IE         | 1.598 |
 | news-ws-gahuza                  | BlackBerry Browser         | 0.061 |
 | news-ws-gahuza                  | Safari         | 0.183 |
+| news-ws-gahuza                  | Edge         | 0.396 |
 | news-ws-gahuza                  | Android Browser         | 1.187 |
 | news-ws-gujarati                  | Android Browser         | 0.207 |
 | news-ws-gujarati                  | Opera Mini         | 0.098 |
@@ -65,6 +75,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-hausa                  | Safari         | 0.092 |
 | news-ws-hausa                  | Android Browser         | 0.881 |
 | news-ws-hindi                  | Opera Mini         | 2.293 |
+| news-ws-hindi                  | Edge         | 0.082 |
 | news-ws-hindi                  | IE         | 0.712 |
 | news-ws-hindi                  | Android Browser         | 0.465 |
 | news-ws-igbo                  | Android Browser         | 2.649 |
@@ -75,6 +86,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-indonesia                  | Opera Mini         | 4.245 |
 | news-ws-indonesia                  | BlackBerry Browser         | 0.115 |
 | news-ws-indonesia                  | Safari         | 0.142 |
+| news-ws-indonesia                  | Edge         | 0.085 |
 | news-ws-indonesia                  | Android Browser         | 1.045 |
 | news-ws-indonesia                  | IE         | 0.373 |
 | news-ws-korean                  | IE         | 8.626 |
@@ -82,6 +94,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-kyrgyz                  | Opera Mini         | 1.672 |
 | news-ws-kyrgyz                  | IE         | 0.678 |
 | news-ws-kyrgyz                  | Android Browser         | 1.235 |
+| news-ws-kyrgyz                  | Edge         | 0.073 |
 | news-ws-kyrgyz                  | Safari         | 0.121 |
 | news-ws-marathi                  | Opera Mini         | 0.819 |
 | news-ws-marathi                  | IE         | 0.303 |
@@ -89,6 +102,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-mundo                  | Opera Mini         | 0.136 |
 | news-ws-mundo                  | IE         | 1.130 |
 | news-ws-mundo                  | Safari         | 0.267 |
+| news-ws-mundo                  | Edge         | 0.174 |
 | news-ws-mundo                  | Android Browser         | 0.486 |
 | news-ws-nepali                  | Opera Mini         | 1.319 |
 | news-ws-nepali                  | IE         | 0.231 |
@@ -98,6 +112,8 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-pashto                  | IE         | 2.155 |
 | news-ws-pashto                  | Android Browser         | 1.643 |
 | news-ws-pashto                  | Safari         | 0.256 |
+| news-ws-pashto                  | Edge         | 0.438 |
+| news-ws-persian                  | Edge         | 0.213 |
 | news-ws-persian                  | IE         | 2.282 |
 | news-ws-persian                  | Opera Mini         | 0.781 |
 | news-ws-persian                  | Safari         | 0.186 |
@@ -107,8 +123,10 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-pidgin                  | BlackBerry Browser         | 0.141 |
 | news-ws-pidgin                  | Android Browser         | 0.359 |
 | news-ws-pidgin                  | Safari         | 0.059 |
+| news-ws-pidgin                  | Edge         | 0.100 |
 | news-ws-portuguese                  | Opera Mini         | 0.132 |
 | news-ws-portuguese                  | IE         | 1.066 |
+| news-ws-portuguese                  | Edge         | 0.231 |
 | news-ws-portuguese                  | Safari         | 0.132 |
 | news-ws-portuguese                  | Android Browser         | 0.531 |
 | news-ws-punjabi                  | IE         | 0.089 |
@@ -118,30 +136,37 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-russian                  | Opera Mini         | 0.314 |
 | news-ws-russian                  | Safari         | 0.242 |
 | news-ws-russian                  | Android Browser         | 0.557 |
+| news-ws-russian                  | Edge         | 0.204 |
+| news-ws-serbian                  | Edge         | 0.154 |
 | news-ws-serbian                  | Android Browser         | 1.368 |
 | news-ws-serbian                  | Opera Mini         | 0.121 |
 | news-ws-serbian                  | Safari         | 0.065 |
 | news-ws-serbian                  | IE         | 0.664 |
+| news-ws-sinhala                  | Edge         | 0.313 |
 | news-ws-sinhala                  | Android Browser         | 1.091 |
 | news-ws-sinhala                  | Opera Mini         | 0.466 |
 | news-ws-sinhala                  | Safari         | 0.140 |
 | news-ws-sinhala                  | IE         | 1.930 |
 | news-ws-somali                  | Opera Mini         | 6.497 |
 | news-ws-somali                  | IE         | 0.912 |
+| news-ws-somali                  | Edge         | 0.190 |
 | news-ws-somali                  | Android Browser         | 0.773 |
 | news-ws-somali                  | Safari         | 0.126 |
 | news-ws-swahili                  | Opera Mini         | 35.538 |
+| news-ws-swahili                  | Edge         | 0.104 |
 | news-ws-swahili                  | Android Browser         | 2.954 |
 | news-ws-swahili                  | IE         | 0.689 |
 | news-ws-swahili                  | BlackBerry Browser         | 0.058 |
 | news-ws-swahili                  | Safari         | 0.133 |
 | news-ws-tamil                  | Opera Mini         | 1.680 |
 | news-ws-tamil                  | Android Browser         | 0.477 |
+| news-ws-tamil                  | Edge         | 0.108 |
 | news-ws-tamil                  | Safari         | 0.065 |
 | news-ws-tamil                  | IE         | 0.720 |
 | news-ws-telugu                  | Android Browser         | 0.315 |
 | news-ws-telugu                  | Opera Mini         | 0.334 |
 | news-ws-telugu                  | IE         | 0.189 |
+| news-ws-tigrinya                  | Edge         | 1.786 |
 | news-ws-tigrinya                  | Opera Mini         | 2.967 |
 | news-ws-tigrinya                  | IE         | 3.018 |
 | news-ws-tigrinya                  | Safari         | 0.060 |
@@ -150,54 +175,68 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-turkce                  | IE         | 1.253 |
 | news-ws-turkce                  | Android Browser         | 1.257 |
 | news-ws-turkce                  | Opera Mini         | 0.376 |
+| news-ws-turkce                  | Edge         | 0.076 |
+| news-ws-ukchina                  | Edge         | 0.100 |
 | news-ws-ukchina                  | Safari         | 0.244 |
 | news-ws-ukchina                  | IE         | 2.242 |
 | news-ws-ukchina                  | Android Browser         | 0.112 |
 | news-ws-ukrainian                  | Opera Mini         | 1.167 |
 | news-ws-ukrainian                  | Safari         | 0.150 |
 | news-ws-ukrainian                  | IE         | 0.928 |
+| news-ws-ukrainian                  | Edge         | 0.301 |
 | news-ws-ukrainian                  | Android Browser         | 0.522 |
 | news-ws-urdu                  | IE         | 1.687 |
 | news-ws-urdu                  | Opera Mini         | 2.747 |
 | news-ws-urdu                  | Safari         | 0.137 |
 | news-ws-urdu                  | Android Browser         | 1.757 |
+| news-ws-urdu                  | Edge         | 0.120 |
 | news-ws-uzbek                  | Opera Mini         | 11.235 |
 | news-ws-uzbek                  | IE         | 0.789 |
 | news-ws-uzbek                  | Safari         | 0.449 |
+| news-ws-uzbek                  | Edge         | 0.121 |
 | news-ws-uzbek                  | Android Browser         | 4.955 |
 | news-ws-vietnamese                  | Safari         | 0.529 |
 | news-ws-vietnamese                  | Opera Mini         | 0.672 |
 | news-ws-vietnamese                  | IE         | 2.350 |
 | news-ws-vietnamese                  | Android Browser         | 0.167 |
+| news-ws-vietnamese                  | Edge         | 0.170 |
 | news-ws-vietnamese                  | BlackBerry Browser         | 0.106 |
 | news-ws-yoruba                  | Opera Mini         | 9.196 |
 | news-ws-yoruba                  | Android Browser         | 2.893 |
 | news-ws-yoruba                  | BlackBerry Browser         | 0.063 |
 | news-ws-yoruba                  | Safari         | 0.078 |
+| news-ws-yoruba                  | Edge         | 0.063 |
 | news-ws-yoruba                  | IE         | 0.219 |
 | news-ws-zhongwen                  | IE         | 3.068 |
 | news-ws-zhongwen                  | Android Browser         | 0.133 |
 | news-ws-zhongwen                  | Safari         | 0.241 |
+| news-ws-zhongwen                  | Edge         | 0.079 |
 
 ## Per service breakdown of OS and Browser and their service viewership percentage
 
-| Service                     | Browser           | Percentage |
+| Service                     | OS - Browser & Version           | Percentage |
 | --------------------------- | ----------------- | ---------- |
+| news                  | Windows Phone 10 - Edge 15.x        | 0.067 |
 | news                  | Windows 8 - IE 11.x        | 0.733 |
+| news                  | Windows 10 - Edge 14.x        | 0.091 |
 | news                  | Android - Opera Mini 36.x        | 0.104 |
 | news                  | iOS 7 - Safari 7.x        | 0.115 |
 | news                  | Windows Phone 8 - IE 11.x        | 0.115 |
+| news                  | Windows 10 - Edge 15.x        | 0.124 |
 | news                  | Windows 10 - IE 11.x        | 1.355 |
 | news                  | Android 4 - Android Browser 4.x        | 0.151 |
 | news                  | Java - Opera Mini 4.x        | 0.211 |
 | news                  | Android - Opera Mini 7.x        | 0.229 |
 | news                  | Unspecified - Opera Mini 4.x        | 0.286 |
 | news                  | Windows 7 - IE 11.x        | 3.270 |
+| news-cymru                  | Windows Phone 10 - Edge 15.x        | 0.076 |
 | news-cymru                  | Windows Phone 8 - IE 11.x        | 0.098 |
 | news-cymru                  | Windows 8 - IE 11.x        | 1.186 |
+| news-cymru                  | Windows 10 - Edge 14.x        | 0.152 |
 | news-cymru                  | Android 4 - Android Browser 4.x        | 0.196 |
 | news-cymru                  | iOS 7 - Safari 7.x        | 0.196 |
 | news-cymru                  | Windows 10 - IE 11.x        | 2.351 |
+| news-cymru                  | Windows 10 - Edge 15.x        | 0.359 |
 | news-cymru                  | Windows 7 - IE 11.x        | 5.138 |
 | news-gnl-japanese                  | Windows 8 - IE 11.x        | 1.600 |
 | news-gnl-japanese                  | Windows 10 - IE 11.x        | 4.152 |
@@ -209,6 +248,9 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-naidheachdan                  | iOS 7 - Safari 7.x        | 0.279 |
 | news-naidheachdan                  | Windows 7 - IE 11.x        | 4.747 |
 | news-naidheachdan                  | Java - Opera Mini 8.x        | 0.070 |
+| news-naidheachdan                  | Windows 10 - Edge 14.x        | 0.070 |
+| news-naidheachdan                  | Windows Phone 10 - Edge 14.x        | 0.070 |
+| news-naidheachdan                  | Windows Phone 10 - Edge 15.x        | 0.070 |
 | news-naidheachdan                  | iOS 6 - Safari 6.x        | 0.070 |
 | news-naidheachdan                  | Windows 8 - IE 11.x        | 0.698 |
 | news-naidheachdan                  | Windows 7 - IE 9.x        | 0.105 |
@@ -217,6 +259,8 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-naidheachdan                  | iOS 5 - Safari 5.x        | 0.140 |
 | news-naidheachdan                  | Unspecified - Opera Mini 4.x        | 0.175 |
 | news-naidheachdan                  | Windows 10 - IE 11.x        | 1.920 |
+| news-naidheachdan                  | Windows 10 - Edge 15.x        | 0.209 |
+| news-ws-afaanoromoo                  | Windows 10 - Edge 13.x        | 0.575 |
 | news-ws-afaanoromoo                  | Android - Opera Mini 27.x        | 0.062 |
 | news-ws-afaanoromoo                  | Java - Opera Mini 6.x        | 0.655 |
 | news-ws-afaanoromoo                  | Android - Opera Mini 32.x        | 0.681 |
@@ -228,7 +272,9 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-afaanoromoo                  | Android 2 - Android Browser 2.x        | 0.088 |
 | news-ws-afaanoromoo                  | Windows 7 - IE 9.x        | 0.088 |
 | news-ws-afaanoromoo                  | Android - Opera Mini 16.x        | 0.097 |
+| news-ws-afaanoromoo                  | Windows 10 - Edge 14.x        | 0.106 |
 | news-ws-afaanoromoo                  | Android - Opera Mini 37.x        | 0.115 |
+| news-ws-afaanoromoo                  | Windows 10 - Edge 15.x        | 0.133 |
 | news-ws-afaanoromoo                  | Android 4 - Android Browser 4.x        | 1.363 |
 | news-ws-afaanoromoo                  | Windows 7 - IE 11.x        | 1.398 |
 | news-ws-afaanoromoo                  | Android - Opera Mini 15.x        | 0.142 |
@@ -236,6 +282,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-afaanoromoo                  | Windows 10 - IE 11.x        | 0.168 |
 | news-ws-afaanoromoo                  | Java - Opera Mini 8.x        | 0.221 |
 | news-ws-afaanoromoo                  | VRE - Opera Mini 4.x        | 0.230 |
+| news-ws-afaanoromoo                  | Windows 10 - Edge 12.x        | 0.283 |
 | news-ws-afaanoromoo                  | Android - Opera Mini 35.x        | 0.398 |
 | news-ws-afaanoromoo                  | Java - Opera Mini 4.x        | 4.592 |
 | news-ws-afaanoromoo                  | Unspecified - Opera Mini 4.x        | 4.734 |
@@ -276,6 +323,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-afrique                  | Android - Opera Mini 30.x        | 0.184 |
 | news-ws-afrique                  | Unspecified - Opera Mini 4.x        | 18.467 |
 | news-ws-amharic                  | Windows 10 - IE 11.x        | 0.394 |
+| news-ws-amharic                  | Windows 10 - Edge 13.x        | 0.414 |
 | news-ws-amharic                  | Android - Opera Mini 34.x        | 0.052 |
 | news-ws-amharic                  | Android - Opera Mini 16.x        | 0.057 |
 | news-ws-amharic                  | Android - Opera Mini 13.x        | 0.057 |
@@ -293,12 +341,15 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-amharic                  | Unspecified - Opera Mini 4.x        | 0.922 |
 | news-ws-amharic                  | Android - Opera Mini 20.x        | 0.093 |
 | news-ws-amharic                  | VRE - Opera Mini 4.x        | 0.093 |
+| news-ws-amharic                  | Windows 10 - Edge 14.x        | 0.098 |
 | news-ws-amharic                  | Java - Opera Mini 4.x        | 1.098 |
 | news-ws-amharic                  | Android - Opera Mini 36.x        | 1.140 |
 | news-ws-amharic                  | Android 4 - Android Browser 4.x        | 1.243 |
 | news-ws-amharic                  | Windows 7 - IE 11.x        | 1.394 |
+| news-ws-amharic                  | Windows 10 - Edge 15.x        | 0.140 |
 | news-ws-amharic                  | Android - Opera Mini 15.x        | 0.145 |
 | news-ws-amharic                  | Windows 8 - IE 11.x        | 0.150 |
+| news-ws-amharic                  | Windows 10 - Edge 12.x        | 0.192 |
 | news-ws-amharic                  | Java - Opera Mini 8.x        | 0.212 |
 | news-ws-amharic                  | Android - Opera Mini 37.x        | 0.218 |
 | news-ws-amharic                  | Java - Opera Mini 6.x        | 0.290 |
@@ -333,6 +384,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-bengali                  | Android - Opera Mini 14.x        | 0.069 |
 | news-ws-bengali                  | Windows 7 - IE 11.x        | 0.079 |
 | news-ws-bengali                  | Android - Opera Mini 10.x        | 0.082 |
+| news-ws-bengali                  | Windows Phone 10 - Edge 14.x        | 0.085 |
 | news-ws-bengali                  | Android 4 - Android Browser 4.x        | 0.865 |
 | news-ws-bengali                  | Android - Opera Mini 18.x        | 0.089 |
 | news-ws-bengali                  | Java - Opera Mini 8.x        | 0.090 |
@@ -357,6 +409,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-gahuza                  | Android - Opera Mini 9.x        | 0.152 |
 | news-ws-gahuza                  | Android - Opera Mini 37.x        | 0.152 |
 | news-ws-gahuza                  | Android - Opera Mini 23.x        | 0.152 |
+| news-ws-gahuza                  | Windows 10 - Edge 13.x        | 0.152 |
 | news-ws-gahuza                  | Android - Opera Mini 36.x        | 1.613 |
 | news-ws-gahuza                  | Android - Opera Mini 26.x        | 0.167 |
 | news-ws-gahuza                  | Android - Opera Mini 24.x        | 0.198 |
@@ -522,6 +575,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-pashto                  | Windows Phone 8 - IE 11.x        | 0.066 |
 | news-ws-pashto                  | Java - Opera Mini 4.x        | 0.908 |
 | news-ws-pashto                  | Android 2 - Android Browser 2.x        | 0.116 |
+| news-ws-pashto                  | Windows 10 - Edge 15.x        | 0.124 |
 | news-ws-pashto                  | Windows 7 - IE 11.x        | 1.271 |
 | news-ws-pashto                  | Android 4 - Android Browser 4.x        | 1.511 |
 | news-ws-pashto                  | iOS 7 - Safari 7.x        | 0.165 |
@@ -530,11 +584,15 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-pashto                  | Windows 8 - IE 11.x        | 0.305 |
 | news-ws-pashto                  | Windows 10 - IE 11.x        | 0.363 |
 | news-ws-pashto                  | Android - Opera Mini 18.x        | 0.050 |
+| news-ws-pashto                  | Windows 10 - Edge 14.x        | 0.050 |
+| news-ws-pashto                  | Windows 10 - Edge 12.x        | 0.050 |
 | news-ws-persian                  | Java - Opera Mini 4.x        | 0.296 |
 | news-ws-persian                  | Windows 8 - IE 11.x        | 0.352 |
 | news-ws-persian                  | Windows 10 - IE 11.x        | 0.413 |
 | news-ws-persian                  | Android - Opera Mini 26.x        | 0.050 |
 | news-ws-persian                  | Windows 7 - IE 10.x        | 0.052 |
+| news-ws-persian                  | Windows 10 - Edge 14.x        | 0.055 |
+| news-ws-persian                  | Windows 10 - Edge 15.x        | 0.056 |
 | news-ws-persian                  | Windows 7 - IE 9.x        | 0.060 |
 | news-ws-persian                  | Android - Opera Mini 7.x        | 0.102 |
 | news-ws-persian                  | iOS 7 - Safari 7.x        | 0.104 |
@@ -571,7 +629,9 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-portuguese                  | Windows Phone 8 - IE 11.x        | 0.287 |
 | news-ws-portuguese                  | Windows 7 - IE 11.x        | 0.379 |
 | news-ws-portuguese                  | Android 4 - Android Browser 4.x        | 0.465 |
+| news-ws-portuguese                  | Windows Phone 10 - Edge 14.x        | 0.052 |
 | news-ws-portuguese                  | iOS 7 - Safari 7.x        | 0.067 |
+| news-ws-portuguese                  | Windows Phone 10 - Edge 15.x        | 0.073 |
 | news-ws-punjabi                  | Android 4 - Android Browser 4.x        | 0.367 |
 | news-ws-punjabi                  | Android - Opera Mini 36.x        | 0.058 |
 | news-ws-punjabi                  | Java - Opera Mini 4.x        | 0.062 |
@@ -580,15 +640,19 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-russian                  | Windows 10 - IE 11.x        | 0.342 |
 | news-ws-russian                  | Android - Opera Mini 7.x        | 0.050 |
 | news-ws-russian                  | Android 4 - Android Browser 4.x        | 0.508 |
+| news-ws-russian                  | Windows Phone 10 - Edge 15.x        | 0.067 |
 | news-ws-russian                  | Java - Opera Mini 4.x        | 0.078 |
 | news-ws-russian                  | iOS 7 - Safari 7.x        | 0.129 |
 | news-ws-russian                  | Windows 7 - IE 11.x        | 1.311 |
+| news-ws-serbian                  | Windows Phone 10 - Edge 15.x        | 0.057 |
 | news-ws-serbian                  | Android 4 - Android Browser 4.x        | 0.672 |
 | news-ws-serbian                  | Windows Phone 8 - IE 11.x        | 0.097 |
 | news-ws-serbian                  | Windows 10 - IE 11.x        | 0.105 |
 | news-ws-serbian                  | Windows 7 - IE 11.x        | 0.308 |
+| news-ws-sinhala                  | Windows Phone 10 - Edge 15.x        | 0.053 |
 | news-ws-sinhala                  | Android 4 - Android Browser 4.x        | 0.539 |
 | news-ws-sinhala                  | Unspecified - Opera Mini 4.x        | 0.060 |
+| news-ws-sinhala                  | Windows Phone 10 - Edge 14.x        | 0.067 |
 | news-ws-sinhala                  | Windows 7 - IE 11.x        | 0.759 |
 | news-ws-sinhala                  | Java - Opera Mini 4.x        | 0.087 |
 | news-ws-sinhala                  | iOS 7 - Safari 7.x        | 0.087 |
@@ -607,6 +671,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-somali                  | Windows 7 - IE 11.x        | 0.360 |
 | news-ws-somali                  | Windows Phone 8 - IE 11.x        | 0.054 |
 | news-ws-somali                  | Android - Opera Mini 28.x        | 0.056 |
+| news-ws-somali                  | Windows 10 - Edge 15.x        | 0.056 |
 | news-ws-somali                  | Android - Opera Mini 24.x        | 0.059 |
 | news-ws-somali                  | Android 4 - Android Browser 4.x        | 0.657 |
 | news-ws-somali                  | Android - Opera Mini 11.x        | 0.067 |
@@ -673,9 +738,11 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-telugu                  | Java - Opera Mini 8.x        | 0.069 |
 | news-ws-telugu                  | Android - Opera Mini 36.x        | 0.089 |
 | news-ws-telugu                  | Java - Opera Mini 4.x        | 0.090 |
+| news-ws-tigrinya                  | Windows 10 - Edge 13.x        | 0.578 |
 | news-ws-tigrinya                  | Android - Opera Mini 33.x        | 0.077 |
 | news-ws-tigrinya                  | Android - Opera Mini 20.x        | 0.077 |
 | news-ws-tigrinya                  | Windows 7 - IE 9.x        | 0.077 |
+| news-ws-tigrinya                  | Windows 10 - Edge 14.x        | 0.094 |
 | news-ws-tigrinya                  | Android 4 - Android Browser 4.x        | 0.995 |
 | news-ws-tigrinya                  | Android - Opera Mini 32.x        | 0.111 |
 | news-ws-tigrinya                  | Android - Opera Mini 35.x        | 0.111 |
@@ -683,9 +750,11 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-tigrinya                  | Android - Opera Mini 15.x        | 0.128 |
 | news-ws-tigrinya                  | Java - Opera Mini 4.x        | 0.128 |
 | news-ws-tigrinya                  | Android - Opera Mini 7.x        | 1.547 |
+| news-ws-tigrinya                  | Windows 10 - Edge 15.x        | 0.187 |
 | news-ws-tigrinya                  | Windows 7 - IE 11.x        | 1.990 |
 | news-ws-tigrinya                  | Android - Opera Mini 36.x        | 0.213 |
 | news-ws-tigrinya                  | Windows 8 - IE 11.x        | 0.281 |
+| news-ws-tigrinya                  | Windows 10 - Edge 12.x        | 0.323 |
 | news-ws-tigrinya                  | Windows 10 - IE 11.x        | 0.425 |
 | news-ws-tigrinya                  | Windows 7 - IE 10.x        | 0.051 |
 | news-ws-tigrinya                  | Windows 8 - IE 10.x        | 0.051 |
@@ -711,6 +780,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-ukrainian                  | Windows 8 - IE 11.x        | 0.063 |
 | news-ws-ukrainian                  | iOS 7 - Safari 7.x        | 0.070 |
 | news-ws-ukrainian                  | Android - Opera Mini 35.x        | 0.086 |
+| news-ws-ukrainian                  | Windows Phone 10 - Edge 15.x        | 0.108 |
 | news-ws-ukrainian                  | Windows 10 - IE 11.x        | 0.132 |
 | news-ws-ukrainian                  | Windows Phone 8 - IE 11.x        | 0.155 |
 | news-ws-ukrainian                  | Java - Opera Mini 4.x        | 0.180 |
@@ -752,6 +822,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-uzbek                  | Android - Opera Mini 11.x        | 0.055 |
 | news-ws-uzbek                  | Android - Opera Mini 15.x        | 0.055 |
 | news-ws-uzbek                  | Unspecified - Opera Mini 4.x        | 0.055 |
+| news-ws-uzbek                  | Windows 10 - Edge 15.x        | 0.055 |
 | news-ws-uzbek                  | Windows 8 - IE 11.x        | 0.066 |
 | news-ws-vietnamese                  | iOS 6 - Safari 6.x        | 0.068 |
 | news-ws-vietnamese                  | Windows 7 - IE 11.x        | 0.792 |
@@ -763,6 +834,7 @@ This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testi
 | news-ws-vietnamese                  | Android - Opera Mini 36.x        | 0.227 |
 | news-ws-vietnamese                  | iOS 7 - Safari 7.x        | 0.245 |
 | news-ws-vietnamese                  | Windows 10 - IE 11.x        | 0.307 |
+| news-ws-vietnamese                  | Windows Phone 10 - Edge 15.x        | 0.056 |
 | news-ws-yoruba                  | Android - Opera Mini 33.x        | 0.109 |
 | news-ws-yoruba                  | Android - Opera Mini 31.x        | 0.109 |
 | news-ws-yoruba                  | Unspecified - Opera Mini 4.x        | 1.157 |
