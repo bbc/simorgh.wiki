@@ -4,6 +4,54 @@ This page has stats for the browser figures that do not support srcset per servi
 
 This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testing as it gives visual context to which `.jpg` is being rendered based on the 4 variations of `src`, `srcset`, `<noscript>src</noscript>` and `<noscript>srcset</noscript>`.
 
+Based on the [per service breakdown of browser and their service viewership percentage]() the following table highlights per service what we should be optimising for based on October 2018 stats. 
+
+| Service                     | Optimise for |
+| --------------------------- | ------------ |
+| news                  | Dektop   |
+| news-cymru                  | Desktop |
+| news-gnl-japanese                  | Desktop  |
+| news-naidheachdan                  | Desktop   |
+| news-ws-afaanoromoo                  | Mobile    |
+| news-ws-afrique                  | Mobile     | 
+| news-ws-amharic                  | Mobile     |
+| news-ws-arabic                  | Mobile      | 
+| news-ws-azeri                  | Mobile        | 
+| news-ws-bengali                  | Mobile      | 
+| news-ws-burmese                  | Mobile      | 
+| news-ws-gahuza                  | Mobile       | 
+| news-ws-gujarati                  | Mobile     |
+| news-ws-hausa                  | Mobile        | 
+| news-ws-hindi                  | Mobile       | 
+| news-ws-igbo                  | Mobile        | 
+| news-ws-indonesia                  | Mobile     | 
+| news-ws-korean                  | Desktop       | 
+| news-ws-kyrgyz                  | Mobile        | 
+| news-ws-marathi                  | Mobile       | 
+| news-ws-mundo                  | Desktop         | 
+| news-ws-nepali                  | Mobile         | 
+| news-ws-pashto                  | Mobile         | 
+| news-ws-persian                  | Desktop       | 
+| news-ws-pidgin                  | Mobile         | 
+| news-ws-portuguese                  | Desktop      | 
+| news-ws-punjabi                  | Mobile          | 
+| news-ws-russian                  | Desktop         | 
+| news-ws-serbian                  | Mobile          | 
+| news-ws-sinhala                  | Desktop         | 
+| news-ws-somali                  | Mobile          | 
+| news-ws-swahili                  | Mobile        | 
+| news-ws-tamil                  | Mobile          | 
+| news-ws-telugu                  | Mobile         | 
+| news-ws-tigrinya                  | Mobile        | 
+| news-ws-turkce                  | Mobile           | 
+| news-ws-ukchina                  | Desktop        | 
+| news-ws-ukrainian                  | Mobile        | 
+| news-ws-urdu                  | Mobile           | 
+| news-ws-uzbek                  | Mobile          | 
+| news-ws-vietnamese                  | Desktop       | 
+| news-ws-yoruba                  | Mobile           | 
+| news-ws-zhongwen                  | Desktop         | 
+
 ## Per service breakdown of Browser and their service viewership percentage
 
 | Service                     | Browser           | Percentage |
