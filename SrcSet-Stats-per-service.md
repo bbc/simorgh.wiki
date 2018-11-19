@@ -4,7 +4,7 @@ This page has stats for the browser figures that do not support srcset per servi
 
 This [codepen](https://codepen.io/phil-lee/full/aQNvmN) should be used for testing as it gives visual context to which `.jpg` is being rendered based on the 4 variations of `src`, `srcset`, `<noscript>src</noscript>` and `<noscript>srcset</noscript>`.
 
-Based on the [per service breakdown of browser and their service viewership percentage]() the following table highlights per service what we should be optimising for based on October 2018 stats. 
+Based on the [per service breakdown of browser and their service viewership percentage](https://github.com/BBC-News/simorgh/wiki/SrcSet-Stats-per-service#per-service-breakdown-of-browser-and-their-service-viewership-percentage) the following table highlights per service what we should be optimising for based on October 2018 stats. 
 
 | Service                     | Optimise for |
 | --------------------------- | ------------ |
