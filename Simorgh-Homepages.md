@@ -1,10 +1,10 @@
 # Launched & Live pages:
 
-| Service | Local | Test | Stage | Live |
-|---------|-------|------|-------|------|
-| Igbo | [local](http://localhost.bbc.com/igbo) | [test](https://www.test.bbc.com/igbo) | [stage](https://www.stage.bbc.com/igbo) | [live](https://www.bbc.com/igbo) | 
-| Pidgin | [local](http://localhost.bbc.com/pidgin) | [test](https://www.test.bbc.com/pidgin) | [stage](https://www.stage.bbc.com/pidgin) | [live](https://www.bbc.com/pidgin) | 
-| Yoruba | [local](http://localhost.bbc.com/yoruba) | [test](https://www.test.bbc.com/yoruba) | [stage](https://www.stage.bbc.com/yoruba) | [live](https://www.bbc.com/yoruba) | 
+| Service | Local | Test | Stage | Live | Launch Date |
+|---------|-------|------|-------|------|-------------|
+| Igbo | [local](http://localhost.bbc.com/igbo) | [test](https://www.test.bbc.com/igbo) | [stage](https://www.stage.bbc.com/igbo) | [live](https://www.bbc.com/igbo) | July 15th 2019 |
+| Pidgin | [local](http://localhost.bbc.com/pidgin) | [test](https://www.test.bbc.com/pidgin) | [stage](https://www.stage.bbc.com/pidgin) | [live](https://www.bbc.com/pidgin) | July 15th 2019 |
+| Yoruba | [local](http://localhost.bbc.com/yoruba) | [test](https://www.test.bbc.com/yoruba) | [stage](https://www.stage.bbc.com/yoruba) | [live](https://www.bbc.com/yoruba) | July 15th 2019 | 
 
 # Pages in development:
 | Service | Local | Test | Stage | Live |
