@@ -21,7 +21,6 @@
 | Gujarati | [local](http://localhost.bbc.com/gujarati) | [test](https://www.test.bbc.com/gujarati) | | | 
 | Hausa | [local](http://localhost.bbc.com/hausa) | [test](https://www.test.bbc.com/hausa) | | | 
 | Hindi | [local](http://localhost.bbc.com/hindi) | [test](https://www.test.bbc.com/hindi) | | | 
-| igbo | [local](http://localhost.bbc.com/igbo) | [test](https://www.test.bbc.com/igbo) | | | 
 | Indonesia | [local](http://localhost.bbc.com/indonesia) | [test](https://www.test.bbc.com/indonesia) | | | 
 | Japanese | [local](http://localhost.bbc.com/japanese) | [test](https://www.test.bbc.com/japanese) | | | 
 | Korean | [local](http://localhost.bbc.com/korean) | [test](https://www.test.bbc.com/korean) | | | 
