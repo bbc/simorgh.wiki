@@ -1,47 +1,50 @@
-# Launched & Live pages:
+<!-- This table is generated with https://gist.github.com/dr3/e9def5379ac1c403e61b57af3d6c3f7a -->
+<!-- If yo update it please tell Drew so the script can be updated -->
 
 | Service | Local | Test | Stage | Live | Launch Date |
 |---------|-------|------|-------|------|-------------|
-| Igbo | [local](http://localhost.bbc.com/igbo) | [test](https://www.test.bbc.com/igbo) | [stage](https://www.stage.bbc.com/igbo) | [live](https://www.bbc.com/igbo) | July 15th 2019 |
-| Pidgin | [local](http://localhost.bbc.com/pidgin) | [test](https://www.test.bbc.com/pidgin) | [stage](https://www.stage.bbc.com/pidgin) | [live](https://www.bbc.com/pidgin) | July 15th 2019 |
-| Yoruba | [local](http://localhost.bbc.com/yoruba) | [test](https://www.test.bbc.com/yoruba) | [stage](https://www.stage.bbc.com/yoruba) | [live](https://www.bbc.com/yoruba) | July 15th 2019 | 
-
-# Pages in development:
-| Service | Local | Test | Stage | Live |
-|---------|-------|------|-------|------|
-| Afaanoromoo | [local](http://localhost.bbc.com/afaanoromoo) | [test](https://www.test.bbc.com/afaanoromoo) | | | 
-| Afrique | [local](http://localhost.bbc.com/afrique) | [test](https://www.test.bbc.com/afrique) | | | 
-| Amharic | [local](http://localhost.bbc.com/amharic) | [test](https://www.test.bbc.com/amharic) | | | 
-| Arabic | [local](http://localhost.bbc.com/arabic) | [test](https://www.test.bbc.com/arabic) | | | 
-| Azeri | [local](http://localhost.bbc.com/azeri) | [test](https://www.test.bbc.com/azeri) | | | 
-| Bengali | [local](http://localhost.bbc.com/bengali) | [test](https://www.test.bbc.com/bengali) | | |
-| Burmese | [local](http://localhost.bbc.com/burmese) | [test](https://www.test.bbc.com/burmese) | | |
-| Cymrufyw | [local](http://localhost.bbc.com/cymrufyw) | [test](https://www.test.bbc.com/cymrufyw) | | | 
-| Gahuza | [local](http://localhost.bbc.com/gahuza) | [test](https://www.test.bbc.com/gahuza) | | | 
-| Gujarati | [local](http://localhost.bbc.com/gujarati) | [test](https://www.test.bbc.com/gujarati) | | | 
-| Hausa | [local](http://localhost.bbc.com/hausa) | [test](https://www.test.bbc.com/hausa) | | | 
-| Hindi | [local](http://localhost.bbc.com/hindi) | [test](https://www.test.bbc.com/hindi) | | | 
-| Indonesia | [local](http://localhost.bbc.com/indonesia) | [test](https://www.test.bbc.com/indonesia) | | | 
-| Japanese | [local](http://localhost.bbc.com/japanese) | [test](https://www.test.bbc.com/japanese) | | | 
-| Korean | [local](http://localhost.bbc.com/korean) | [test](https://www.test.bbc.com/korean) | | | 
-| Kyrgyz | [local](http://localhost.bbc.com/kyrgyz) | [test](https://www.test.bbc.com/kyrgyz) | | | 
-| Marathi | [local](http://localhost.bbc.com/marathi) | [test](https://www.test.bbc.com/marathi) | | | 
-| Mundo | [local](http://localhost.bbc.com/mundo) | [test](https://www.test.bbc.com/mundo) | | | 
-| Naidheachdan | [local](http://localhost.bbc.com/naidheachdan) | [test](https://www.test.bbc.com/naidheachdan) | | | 
-| Nepali | [local](http://localhost.bbc.com/nepali) | [test](https://www.test.bbc.com/nepali) | | | 
-| Pashto | [local](http://localhost.bbc.com/pashto) | [test](https://www.test.bbc.com/pashto) | | | 
-| Persian | [local](http://localhost.bbc.com/persian) | [test](https://www.test.bbc.com/persian) | | | 
-| Portuguese | [local](http://localhost.bbc.com/portuguese) | [test](https://www.test.bbc.com/portuguese) | | | 
-| Punjabi | [local](http://localhost.bbc.com/punjabi) | [test](https://www.test.bbc.com/punjabi) | | | 
-| Russian | [local](http://localhost.bbc.com/russian) | [test](https://www.test.bbc.com/russian) | | | 
-| Sinhala | [local](http://localhost.bbc.com/sinhala) | [test](https://www.test.bbc.com/sinhala) | | | 
-| Somali | [local](http://localhost.bbc.com/somali) | [test](https://www.test.bbc.com/somali) | | | 
-| Swahili | [local](http://localhost.bbc.com/swahili) | [test](https://www.test.bbc.com/swahili) | | | 
-| Tamil | [local](http://localhost.bbc.com/tamil) | [test](https://www.test.bbc.com/tamil) | | | 
-| Telugu | [local](http://localhost.bbc.com/telugu) | [test](https://www.test.bbc.com/telugu) | | | 
-| Thai | [local](http://localhost.bbc.com/thai) | [test](https://www.test.bbc.com/thai) | | | 
-| Tigrinya | [local](http://localhost.bbc.com/tigrinya) | [test](https://www.test.bbc.com/tigrinya) | | | 
-| Turkce | [local](http://localhost.bbc.com/turkce) | [test](https://www.test.bbc.com/turkce) | | | 
-| Ukrainian | [local](http://localhost.bbc.com/ukrainian) | [test](https://www.test.bbc.com/ukrainian) | | | 
-| Urdu | [local](http://localhost.bbc.com/urdu) | [test](https://www.test.bbc.com/urdu) | | | 
-| Uzbek | [local](http://localhost.bbc.com/uzbek) | [test](https://www.test.bbc.com/uzbek) | | | 
+| Afaanoromoo | [frontpage](http://localhost.bbc.com/afaanoromoo) - [article](http://localhost.bbc.com/articles/c4g19kgl85ko) | [frontpage](https://www.test.bbc.com/afaanoromoo) - [article](https://www.test.bbc.com/articles/c4g19kgl85ko) |  |  |  |
+| Afrique | [frontpage](http://localhost.bbc.com/afrique) - [article](http://localhost.bbc.com/articles/cz216x22106o) | [frontpage](https://www.test.bbc.com/afrique) - [article](https://www.test.bbc.com/articles/cz216x22106o) |  |  |  |
+| Amharic | [frontpage](http://localhost.bbc.com/amharic) - [article](http://localhost.bbc.com/articles/c3rykrrvy19o) | [frontpage](https://www.test.bbc.com/amharic) - [article](https://www.test.bbc.com/articles/c3rykrrvy19o) |  |  |  |
+| Arabic | [frontpage](http://localhost.bbc.com/arabic) - [article](http://localhost.bbc.com/articles/c69dvq19k63o) | [frontpage](https://www.test.bbc.com/arabic) - [article](https://www.test.bbc.com/articles/c69dvq19k63o) |  |  |  |
+| Azeri | [frontpage](http://localhost.bbc.com/azeri) - [article](http://localhost.bbc.com/articles/c5k08pqnzexo) | [frontpage](https://www.test.bbc.com/azeri) - [article](https://www.test.bbc.com/articles/c5k08pqnzexo) |  |  |  |
+| Bengali | [frontpage](http://localhost.bbc.com/bengali) - [article](http://localhost.bbc.com/articles/c6p3yp5zzmeo) | [frontpage](https://www.test.bbc.com/bengali) - [article](https://www.test.bbc.com/articles/c6p3yp5zzmeo) |  |  |  |
+| Burmese | [frontpage](http://localhost.bbc.com/burmese) - [article](http://localhost.bbc.com/articles/c3w1kwwmm5yo) | [frontpage](https://www.test.bbc.com/burmese) - [article](https://www.test.bbc.com/articles/c3w1kwwmm5yo) |  |  |  |
+| Cymrufyw | [frontpage](http://localhost.bbc.com/cymrufyw) - [article](http://localhost.bbc.com/articles/c06p32z9x2mo) | [frontpage](https://www.test.bbc.com/cymrufyw) - [article](https://www.test.bbc.com/articles/c06p32z9x2mo) |  |  |  |
+| Gahuza | [frontpage](http://localhost.bbc.com/gahuza) - [article](http://localhost.bbc.com/articles/cey23zx8wx8o) | [frontpage](https://www.test.bbc.com/gahuza) - [article](https://www.test.bbc.com/articles/cey23zx8wx8o) |  |  |  |
+| Gujarati | [frontpage](http://localhost.bbc.com/gujarati) - [article](http://localhost.bbc.com/articles/cr5el5kw591o) | [frontpage](https://www.test.bbc.com/gujarati) - [article](https://www.test.bbc.com/articles/cr5el5kw591o) |  |  |  |
+| Hausa | [frontpage](http://localhost.bbc.com/hausa) - [article](http://localhost.bbc.com/articles/c2nr6xqmnewo) | [frontpage](https://www.test.bbc.com/hausa) - [article](https://www.test.bbc.com/articles/c2nr6xqmnewo) |  |  |  |
+| Hindi | [frontpage](http://localhost.bbc.com/hindi) - [article](http://localhost.bbc.com/articles/c0469479x9xo) | [frontpage](https://www.test.bbc.com/hindi) - [article](https://www.test.bbc.com/articles/c0469479x9xo) |  |  |  |
+| Igbo | [frontpage](http://localhost.bbc.com/igbo) - [article](http://localhost.bbc.com/articles/cr1lw620ygjo) | [frontpage](https://www.test.bbc.com/igbo) - [article](https://www.test.bbc.com/articles/cr1lw620ygjo) | [frontpage](https://www.stage.bbc.com/igbo) | [frontpage](https://www.bbc.com/igbo) | July 15th 2019 (frontpage) |
+| Indonesia | [frontpage](http://localhost.bbc.com/indonesia) - [article](http://localhost.bbc.com/articles/c0q2zq8pzvzo) | [frontpage](https://www.test.bbc.com/indonesia) - [article](https://www.test.bbc.com/articles/c0q2zq8pzvzo) |  |  |  |
+| Japanese | [frontpage](http://localhost.bbc.com/japanese) - [article](http://localhost.bbc.com/articles/c693w95w0mko) | [frontpage](https://www.test.bbc.com/japanese) - [article](https://www.test.bbc.com/articles/c693w95w0mko) |  |  |  |
+| Korean | [frontpage](http://localhost.bbc.com/korean) - [article](http://localhost.bbc.com/articles/cpv9kv2yzk6o) | [frontpage](https://www.test.bbc.com/korean) - [article](https://www.test.bbc.com/articles/cpv9kv2yzk6o) |  |  |  |
+| Kyrgyz | [frontpage](http://localhost.bbc.com/kyrgyz) - [article](http://localhost.bbc.com/articles/c3xd4xg3rm9o) | [frontpage](https://www.test.bbc.com/kyrgyz) - [article](https://www.test.bbc.com/articles/c3xd4xg3rm9o) |  |  |  |
+| Marathi | [frontpage](http://localhost.bbc.com/marathi) - [article](http://localhost.bbc.com/articles/cp47g4myxz7o) | [frontpage](https://www.test.bbc.com/marathi) - [article](https://www.test.bbc.com/articles/cp47g4myxz7o) |  |  |  |
+| Mundo | [frontpage](http://localhost.bbc.com/mundo) - [article](http://localhost.bbc.com/articles/c45965g63xno) | [frontpage](https://www.test.bbc.com/mundo) - [article](https://www.test.bbc.com/articles/c45965g63xno) |  |  |  |
+| Naidheachdan | [frontpage](http://localhost.bbc.com/naidheachdan) - [article](http://localhost.bbc.com/articles/c18q7nedn2ko) | [frontpage](https://www.test.bbc.com/naidheachdan) - [article](https://www.test.bbc.com/articles/c18q7nedn2ko) |  |  |  |
+| Nepali | [frontpage](http://localhost.bbc.com/nepali) - [article](http://localhost.bbc.com/articles/cl90j9m3mn6o) | [frontpage](https://www.test.bbc.com/nepali) - [article](https://www.test.bbc.com/articles/cl90j9m3mn6o) |  |  |  |
+| News | [frontpage](http://localhost.bbc.com/news) - [article](http://localhost.bbc.com/articles/c0g992jmmkko) | [frontpage](https://www.test.bbc.com/news) - [article](https://www.test.bbc.com/articles/c0g992jmmkko) | [article](https://www.stage.bbc.com/articles/c8xxl4l3dzeo) | [article](https://www.bbc.com/articles/c8xxl4l3dzeo) | April 1st 2019 (article) |
+| Pashto | [frontpage](http://localhost.bbc.com/pashto) - [article](http://localhost.bbc.com/articles/cng0e8v85eko) | [frontpage](https://www.test.bbc.com/pashto) - [article](https://www.test.bbc.com/articles/cng0e8v85eko) |  |  |  |
+| Persian | [frontpage](http://localhost.bbc.com/persian) - [article](http://localhost.bbc.com/articles/c4vlle3q337o) | [frontpage](https://www.test.bbc.com/persian) - [article](https://www.test.bbc.com/articles/c4vlle3q337o) |  |  |  |
+| Pidgin | [frontpage](http://localhost.bbc.com/pidgin) - [article](http://localhost.bbc.com/articles/cwl08rd38l6o) | [frontpage](https://www.test.bbc.com/pidgin) - [article](https://www.test.bbc.com/articles/cwl08rd38l6o) | [frontpage](https://www.stage.bbc.com/pidgin) | [frontpage](https://www.bbc.com/pidgin) | July 15th 2019 (frontpage) |
+| Portuguese | [frontpage](http://localhost.bbc.com/portuguese) - [article](http://localhost.bbc.com/articles/cerj3rk9mmyo) | [frontpage](https://www.test.bbc.com/portuguese) - [article](https://www.test.bbc.com/articles/cerj3rk9mmyo) |  |  |  |
+| Punjabi | [frontpage](http://localhost.bbc.com/punjabi) - [article](http://localhost.bbc.com/articles/c0l79lr39qyo) | [frontpage](https://www.test.bbc.com/punjabi) - [article](https://www.test.bbc.com/articles/c0l79lr39qyo) |  |  |  |
+| Russian | [frontpage](http://localhost.bbc.com/russian) - [article](http://localhost.bbc.com/articles/ck7pz7re3zgo) | [frontpage](https://www.test.bbc.com/russian) - [article](https://www.test.bbc.com/articles/ck7pz7re3zgo) |  |  |  |
+| Serbian |  |  |  |  |  |
+| Sinhala | [frontpage](http://localhost.bbc.com/sinhala) - [article](http://localhost.bbc.com/articles/c45w255zlexo) | [frontpage](https://www.test.bbc.com/sinhala) - [article](https://www.test.bbc.com/articles/c45w255zlexo) |  |  |  |
+| Somali | [frontpage](http://localhost.bbc.com/somali) - [article](http://localhost.bbc.com/articles/cgn6emk3jm8o) | [frontpage](https://www.test.bbc.com/somali) - [article](https://www.test.bbc.com/articles/cgn6emk3jm8o) |  |  |  |
+| Sport | [frontpage](http://localhost.bbc.com/sport) - [article](http://localhost.bbc.com/articles/c1k48dxykddo) | [frontpage](https://www.test.bbc.com/sport) - [article](https://www.test.bbc.com/articles/c1k48dxykddo) |  |  |  |
+| Swahili | [frontpage](http://localhost.bbc.com/swahili) - [article](http://localhost.bbc.com/articles/czjqge2jwn2o) | [frontpage](https://www.test.bbc.com/swahili) - [article](https://www.test.bbc.com/articles/czjqge2jwn2o) |  |  |  |
+| Tamil | [frontpage](http://localhost.bbc.com/tamil) - [article](http://localhost.bbc.com/articles/cwl08ll3me8o) | [frontpage](https://www.test.bbc.com/tamil) - [article](https://www.test.bbc.com/articles/cwl08ll3me8o) |  |  |  |
+| Telugu | [frontpage](http://localhost.bbc.com/telugu) - [article](http://localhost.bbc.com/articles/cq0y4008d4vo) | [frontpage](https://www.test.bbc.com/telugu) - [article](https://www.test.bbc.com/articles/cq0y4008d4vo) |  |  |  |
+| Thai | [frontpage](http://localhost.bbc.com/thai) - [article](http://localhost.bbc.com/articles/c3qxeqm7ldjo) | [frontpage](https://www.test.bbc.com/thai) - [article](https://www.test.bbc.com/articles/c3qxeqm7ldjo) |  |  |  |
+| Tigrinya | [frontpage](http://localhost.bbc.com/tigrinya) - [article](http://localhost.bbc.com/articles/c12g32eldk6o) | [frontpage](https://www.test.bbc.com/tigrinya) - [article](https://www.test.bbc.com/articles/c12g32eldk6o) |  |  |  |
+| Turkce | [frontpage](http://localhost.bbc.com/turkce) - [article](http://localhost.bbc.com/articles/cr2d32lwww2o) | [frontpage](https://www.test.bbc.com/turkce) - [article](https://www.test.bbc.com/articles/cr2d32lwww2o) |  |  |  |
+| Ukchina |  |  |  |  |  |
+| Ukrainian | [frontpage](http://localhost.bbc.com/ukrainian) - [article](http://localhost.bbc.com/articles/c0glz45kqz6o) | [frontpage](https://www.test.bbc.com/ukrainian) - [article](https://www.test.bbc.com/articles/c0glz45kqz6o) |  |  |  |
+| Urdu | [frontpage](http://localhost.bbc.com/urdu) - [article](http://localhost.bbc.com/articles/cx621klkm1ro) | [frontpage](https://www.test.bbc.com/urdu) - [article](https://www.test.bbc.com/articles/cx621klkm1ro) |  |  |  |
+| Uzbek | [frontpage](http://localhost.bbc.com/uzbek) - [article](http://localhost.bbc.com/articles/cxj3rjxm6r0o) | [frontpage](https://www.test.bbc.com/uzbek) - [article](https://www.test.bbc.com/articles/cxj3rjxm6r0o) |  |  |  |
+| Vietnamese | [frontpage](http://localhost.bbc.com/vietnamese) - [article](http://localhost.bbc.com/articles/c3y59g5zm19o) | [frontpage](https://www.test.bbc.com/vietnamese) - [article](https://www.test.bbc.com/articles/c3y59g5zm19o) |  |  |  |
+| Yoruba | [frontpage](http://localhost.bbc.com/yoruba) - [article](http://localhost.bbc.com/articles/clw06m0nj8qo) | [frontpage](https://www.test.bbc.com/yoruba) - [article](https://www.test.bbc.com/articles/clw06m0nj8qo) | [frontpage](https://www.stage.bbc.com/yoruba) | [frontpage](https://www.bbc.com/yoruba) | July 15th 2019 (frontpage) |
+| Zhongwen |  |  |  |  |  |
