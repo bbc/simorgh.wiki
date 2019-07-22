@@ -5,7 +5,7 @@
 🌼= local & test & stage & live  
 ❌= Will never be routed
 
-| Service      | HP-C | HP-A | HP-J | HP-S | HP-M | AR-C | AR-A | AR-S | AR-M |
+| Service      | HP Can | HP Amp | HP Jso | HP Swo | HP Man | AR Can | AR Amp | AR Swo | AR Man |
 |--------------|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|:----:|
 | Afaanoromoo  | 🌳   | 🌳   | 🌳  | 🌳   | 🌳   | 🏠   | 🏠   | ❌   | ❌   |
 | Afrique      | 🌳   | 🌳   | 🌳  | 🌳   | 🌳   | 🏠   | 🏠   | ❌   | ❌   |
