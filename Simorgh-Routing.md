@@ -2,7 +2,7 @@
 🏠= local  
 🌳= local & test  
 🎬= local & test & stage  
-🌼= local & test & stage & live
+🌼= local & test & stage & live  
 ❌= Will never be routed
 
 | Service      | HP-C | HP-A | HP-J | HP-S | HP-M | AR-C | AR-A | AR-S | AR-M |
