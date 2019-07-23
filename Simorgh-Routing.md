@@ -5,6 +5,17 @@
 🌼= local & test & stage & live  
 ❌= will never be routed  
 
+HP=Home page  
+AR=Article  
+Ca=Canonical  
+Am=Amp  
+Js=JSON  
+Sw=Service workers  
+Ma=Manifest  
+WS Me=World Service Media Pages  
+
+***
+
 | Service      | HP Ca | HP Am | HP Js | HP Sw | HP Ma | AR Ca | AR Am | AR Sw | AR Ma | WS Me |
 |--------------|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
 | Afaanoromoo  | 🌳    | 🌳    | 🌳    | 🌳    | 🌳    | 🏠    | 🏠    | ❌    | ❌    | ❓    |
