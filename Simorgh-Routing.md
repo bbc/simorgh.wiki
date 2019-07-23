@@ -3,7 +3,7 @@
 🌳= local & test  
 🎬= local & test & stage  
 🌼= local & test & stage & live  
-❌= Will never be routed  
+❌= will never be routed  
 
 | Service      | HP Ca | HP Am | HP Js | HP Sw | HP Ma | AR Ca | AR Am | AR Sw | AR Ma | WS Me |
 |--------------|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|
