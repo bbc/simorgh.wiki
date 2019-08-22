@@ -3,7 +3,7 @@
 
 | Service | Local | Test | Stage | Live | Launch Date |
 |---------|-------|------|-------|------|-------------|
-| Afaanoromoo | [frontpage](http://localhost.bbc.com:7080/afaanoromoo) - [article](http://localhost.bbc.com:7080/afaanoromoo/articles/c4g19kgl85ko) | [frontpage](https://www.test.bbc.com/afaanoromoo) - [article](https://www.test.bbc.com/afaanoromoo/articles/c4g19kgl85ko) |  |  |  |
+| Afaanoromoo | [frontpage](http://localhost.bbc.com:7080/afaanoromoo) - [article](http://localhost.bbc.com:7080/afaanoromoo/articles/c4g19kgl85ko) [liveRadio](http://localhost.bbc.com:7080/afaanoromoo/bbc_afaan_oromoo/liveradio) | [frontpage](https://www.test.bbc.com/afaanoromoo) - [article](https://www.test.bbc.com/afaanoromoo/articles/c4g19kgl85ko) [liveRadio](https://www.test.bbc.com/afaanoromoo/afaanoromoo/bbc_afaan_oromoo/liveradio) |  |  |  |
 | Afrique | [frontpage](http://localhost.bbc.com:7080/afrique) - [article](http://localhost.bbc.com:7080/afrique/articles/cz216x22106o) | [frontpage](https://www.test.bbc.com/afrique) - [article](https://www.test.bbc.com/afrique/articles/cz216x22106o) |  |  |  |
 | Amharic | [frontpage](http://localhost.bbc.com:7080/amharic) - [article](http://localhost.bbc.com:7080/amharic/articles/c3rykrrvy19o) | [frontpage](https://www.test.bbc.com/amharic) - [article](https://www.test.bbc.com/amharic/articles/c3rykrrvy19o) |  |  |  |
 | Arabic | [frontpage](http://localhost.bbc.com:7080/arabic) - [article](http://localhost.bbc.com:7080/arabic/articles/c69dvq19k63o) | [frontpage](https://www.test.bbc.com/arabic) - [article](https://www.test.bbc.com/arabic/articles/c69dvq19k63o) |  |  |  |
