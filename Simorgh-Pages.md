@@ -1,5 +1,5 @@
 <!-- This table is generated with https://gist.github.com/dr3/e9def5379ac1c403e61b57af3d6c3f7a -->
-<!-- If yo update it please tell Drew so the script can be updated -->
+<!-- If you update it please tell Drew so the script can be updated -->
 
 | Service | Local | Test | Stage | Live | Launch Date |
 |---------|-------|------|-------|------|-------------|
@@ -29,7 +29,7 @@
 | Persian | [frontpage](http://localhost.bbc.com:7080/persian) - [article](http://localhost.bbc.com:7080/persian/articles/c4vlle3q337o) | [frontpage](https://www.test.bbc.com/persian) - [article](https://www.test.bbc.com/persian/articles/c4vlle3q337o) |  |  |  |
 | Pidgin | [frontpage](http://localhost.bbc.com:7080/pidgin) - [article](http://localhost.bbc.com:7080/pidgin/articles/cwl08rd38l6o) | [frontpage](https://www.test.bbc.com/pidgin) - [article](https://www.test.bbc.com/pidgin/articles/cwl08rd38l6o) | [frontpage](https://www.stage.bbc.com/pidgin) | [frontpage](https://www.bbc.com/pidgin) | July 15th 2019 (frontpage) |
 | Portuguese | [frontpage](http://localhost.bbc.com:7080/portuguese) | [frontpage](https://www.test.bbc.com/portuguese) |  |  |  |
-| Punjabi | [frontpage](http://localhost.bbc.com:7080/punjabi) - [article](http://localhost.bbc.com:7080/punjabi/articles/c0l79lr39qyo) | [frontpage](https://www.test.bbc.com/punjabi) - [article](https://www.test.bbc.com/punjabi/articles/c0l79lr39qyo) |  |  |  |
+| Punjabi | [frontpage](http://localhost.bbc.com:7080/punjabi) - [article](http://localhost.bbc.com:7080/punjabi/articles/c0l79lr39qyo) | [frontpage](https://www.test.bbc.com/punjabi) - [article](https://www.test.bbc.com/punjabi/articles/c0l79lr39qyo) | [frontpage](https://www.stage.bbc.com/punjabi) | [frontpage](https://www.bbc.com/punjabi) | September 10th 2019 (frontpage) |
 | Russian | [frontpage](http://localhost.bbc.com:7080/russian) - [article](http://localhost.bbc.com:7080/russian/articles/ck7pz7re3zgo) | [frontpage](https://www.test.bbc.com/russian) - [article](https://www.test.bbc.com/russian/articles/ck7pz7re3zgo) |  |  |  |
 | Serbian |  |  |  |  |  |
 | Sinhala | [frontpage](http://localhost.bbc.com:7080/sinhala) - [article](http://localhost.bbc.com:7080/sinhala/articles/c45w255zlexo) | [frontpage](https://www.test.bbc.com/sinhala) - [article](https://www.test.bbc.com/sinhala/articles/c45w255zlexo) |  |  |  |
