@@ -31,6 +31,7 @@
 | Portuguese | [frontpage](http://localhost.bbc.com:7080/portuguese) | [frontpage](https://www.test.bbc.com/portuguese) |  |  |  |
 | Punjabi | [frontpage](http://localhost.bbc.com:7080/punjabi) - [article](http://localhost.bbc.com:7080/punjabi/articles/c0l79lr39qyo) | [frontpage](https://www.test.bbc.com/punjabi) - [article](https://www.test.bbc.com/punjabi/articles/c0l79lr39qyo) | [frontpage](https://www.stage.bbc.com/punjabi) | [frontpage](https://www.bbc.com/punjabi) | September 10th 2019 (frontpage) |
 | Russian | [frontpage](http://localhost.bbc.com:7080/russian) - [article](http://localhost.bbc.com:7080/russian/articles/ck7pz7re3zgo) | [frontpage](https://www.test.bbc.com/russian) - [article](https://www.test.bbc.com/russian/articles/ck7pz7re3zgo) |  |  |  |
+| Scotland | [article](http://localhost.bbc.com:7080/scotland/articles/czwj5l0n210o) |  |  |  |
 | Serbian |  |  |  |  |  |
 | Sinhala | [frontpage](http://localhost.bbc.com:7080/sinhala) - [article](http://localhost.bbc.com:7080/sinhala/articles/c45w255zlexo) | [frontpage](https://www.test.bbc.com/sinhala) - [article](https://www.test.bbc.com/sinhala/articles/c45w255zlexo) |  |  |  |
 | Somali | [frontpage](http://localhost.bbc.com:7080/somali) - [article](http://localhost.bbc.com:7080/somali/articles/cgn6emk3jm8o) | [frontpage](https://www.test.bbc.com/somali) - [article](https://www.test.bbc.com/somali/articles/cgn6emk3jm8o) |  |  |  |
