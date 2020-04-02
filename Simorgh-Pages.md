@@ -1,1 +1,1 @@
-This page has now moved to [Simorgh Release Info](https://github.com/bbc/simorgh/blob/6368e59e11e98be91bc9869098671c365fd4dad3/docs/Simorgh-Release-Info.md)
+This page has now moved to [Simorgh Release Info](https://github.com/bbc/simorgh/blob/simorgh-pages/docs/Simorgh-Release-Info.md)
